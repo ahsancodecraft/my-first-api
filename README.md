@@ -1,4 +1,3 @@
-@"
 # FastAPI Backend Service
 
 RESTful API built with Python and FastAPI.
