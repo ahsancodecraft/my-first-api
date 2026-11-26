@@ -61,7 +61,7 @@ my-first-api/
 
 ## Interactive API Documentation (Swagger UI)
 
-Once the server is running, full interactive documentation is available at `http://127.0.0.1:9000/docs`:
+Once the server is running, full interactive documentation is available at `http://127.0.0.1:8000/docs`:
 
 ![FastAPI Swagger UI](assets/swagger-ui.png)
 
@@ -91,13 +91,13 @@ Once the server is running, full interactive documentation is available at `http
 
 4. **Run the development server**
    ```bash
-   uvicorn main:app --reload --port 9000
+   uvicorn main:app --reload --port 8000
    ```
 
 5. **Explore the API**
-   - **Base URL:** `http://127.0.0.1:9000`
+   - **Base URL:** `http://127.0.0.1:8000`
    - **Swagger UI:** `http://127.0.0.1:9000/docs`
-   - **OpenAPI Schema:** `http://127.0.0.1:9000/openapi.json`
+   - **OpenAPI Schema:** `http://127.0.0.1:8000/openapi.json`
 
 ---
 
