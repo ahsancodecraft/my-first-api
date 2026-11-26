@@ -1,6 +1,8 @@
 # FastAPI Backend Service
 
 RESTful API built with Python and FastAPI.
+## API Documentation Preview
+![FastAPI Swagger UI](assets/swagger-docs.png)
 
 ## Setup & Run
 ``````bash
