@@ -96,7 +96,7 @@ Once the server is running, full interactive documentation is available at `http
 
 5. **Explore the API**
    - **Base URL:** `http://127.0.0.1:8000`
-   - **Swagger UI:** `http://127.0.0.1:9000/docs`
+   - **Swagger UI:** `http://127.0.0.1:8000/docs`
    - **OpenAPI Schema:** `http://127.0.0.1:8000/openapi.json`
 
 ---
